@@ -117,7 +117,7 @@ const links = {
     <footer class="footer">
       <p class="monogram">M <span>&</span> R</p>
       <div class="ornament footer-ornament" aria-hidden="true"><span></span><i>✧</i><span></span></div>
-      <p class="footer-date">3 · IV · MMXXVII</p>
+      <p class="footer-date">III · IV · MMXXVII</p>
     </footer>
   </main>
 </template>
