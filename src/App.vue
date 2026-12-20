@@ -82,7 +82,7 @@ const links = {
         <span>Cómo llegar</span>
       </a>
 
-      <p class="confirm-intro">Confirma tu asistencia</p>
+      <p class="confirm-intro">Si no lo hiciste ya, confirma tu asistencia por favor</p>
       <div class="confirm-buttons">
         <a
           class="action-button action-confirm"
