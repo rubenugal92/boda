@@ -31,6 +31,7 @@ const links = {
           v-if="videoUrl"
           class="invitation-video"
           :src="videoUrl"
+          poster="/videos/bodaLiaRuben-poster.jpg"
           controls
           playsinline
           preload="metadata"
@@ -79,7 +80,6 @@ const links = {
           <circle cx="12" cy="10" r="2.6" />
         </svg>
         <span>Cómo llegar</span>
-        <span class="button-arrow" aria-hidden="true">↗</span>
       </a>
 
       <p class="confirm-intro">Confirma tu asistencia</p>
@@ -96,7 +96,6 @@ const links = {
             <path d="M8 3.8h8" />
           </svg>
           <span>Invitados de Rubén</span>
-          <span class="button-arrow" aria-hidden="true">↗</span>
         </a>
         <a
           class="action-button action-confirm"
@@ -109,11 +108,10 @@ const links = {
             <path d="m4.5 7 7.5 6 7.5-6" />
             <path d="M8 3.8h8" />
           </svg>
-          <span>Invitados de Lia</span>
-          <span class="button-arrow" aria-hidden="true">↗</span>
+          <span>Invitados de Morelia</span>
         </a>
       </div>
-      <p class="actions-note">Gracias por ayudarnos a organizar este día tan especial.</p>
+      <p class="actions-note">Gracias por asistir a este día tan especial.</p>
     </section>
 
     <footer class="footer">
@@ -350,10 +348,16 @@ const links = {
   stroke-linejoin: round;
 }
 .action-location { width: min(100%, 310px); margin: 0 auto 25px; }
-.button-arrow { position: absolute; right: 17px; color: #b29b7b; font-size: 15px; }
 .confirm-intro { margin: 0 0 13px; color: #8e7c68; font-size: 16px; font-style: italic; }
-.confirm-buttons { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
-.action-confirm { padding-inline: 25px; font-size: 9px; letter-spacing: .09em; }
+.confirm-buttons { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
+.action-confirm {
+  width: 100%;
+  min-width: 0;
+  justify-self: stretch;
+  padding-inline: 25px;
+  font-size: 9px;
+  letter-spacing: .09em;
+}
 .actions-note { margin: 17px 0 0; color: #a99a88; font-size: 12px; font-style: italic; }
 .footer { margin: 60px auto 0; }
 .monogram { margin: 0; color: #b3a28b; font-size: 15px; font-style: italic; letter-spacing: .35em; }
@@ -371,8 +375,9 @@ const links = {
   .details { gap: 18px; margin-top: 40px; }
   .detail { min-width: 112px; }
   .actions { margin-top: 43px; }
-  .confirm-buttons { grid-template-columns: 1fr; gap: 9px; }
-  .action-confirm { min-height: 49px; }
+  .confirm-buttons { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; }
+  .action-confirm { gap: 6px; padding-inline: 8px; font-size: 8px; letter-spacing: .04em; }
+  .action-confirm svg { width: 14px; height: 14px; }
   .footer { margin-top: 45px; }
 }
 </style>
